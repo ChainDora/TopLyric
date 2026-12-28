@@ -94,7 +94,7 @@ SMTC（正在播什么 + 播到哪）
 - 同步：SMTC 给位置锚点，本地单调时钟外推，轮询 / 事件重锚
 - 渲染：`FormattedText.BuildGeometry` 描边 + 阴影；超出可用宽度循环滚动；`CompositionTarget.Rendering` 驱动
 
-架构细节见 [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md)。
+架构细节见 [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md)；开发历程与设计取舍见 [docs/DEVLOG.md](docs/DEVLOG.md)。
 
 ## 项目结构
 
@@ -112,7 +112,7 @@ TopLyric/
 │  ├─ TrayIconManager.cs         # 托盘图标与菜单
 │  ├─ AppSettings.cs / AppPaths.cs / Native.cs
 ├─ tools/make_icon.ps1           # 生成 app.ico
-└─ docs/                         # 架构与开发文档
+└─ docs/                         # 架构 / 开发 / 开发历程文档（ARCHITECTURE · DEVELOPMENT · DEVLOG）
 ```
 
 ## 常见问题
