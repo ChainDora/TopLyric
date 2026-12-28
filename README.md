@@ -28,22 +28,20 @@
 
 ## 快速开始
 
-### 直接运行
-
-1. 到 [Releases](../../releases) 下载 `TopLyric.exe`（单文件，Windows 10 1809+）
-2. 需要本机有 [.NET 10 桌面运行时](https://dotnet.microsoft.com/download/dotnet/10.0)（WindowsDesktop）
-3. 双击运行——屏幕顶部会提示「顶栏歌词已就绪 · 播放音乐即显示歌词」，然后播放任意音乐即可
-
-### 从源码构建
+环境：Windows 10 1809+，[.NET 10 SDK](https://dotnet.microsoft.com/download/dotnet/10.0)（只运行不构建的话，有 .NET 10 桌面运行时即可）
 
 ```powershell
-# 需要 .NET 10 SDK
-pwsh tools/make_icon.ps1                                # 生成 app.ico（仓库已附带，可重新生成）
-dotnet build TopLyric.csproj -c Debug                   # 调试构建
-dotnet publish TopLyric.csproj -c Release -o dist       # 发布单文件 exe 到 dist/
+git clone git@github.com:ChainDora/TopLyric.git
+cd TopLyric
+dotnet publish TopLyric.csproj -c Release -o dist    # 生成单文件 exe：dist\TopLyric.exe
+.\dist\TopLyric.exe
 ```
 
-更多说明见 [docs/DEVELOPMENT.md](docs/DEVELOPMENT.md)。
+启动后屏幕顶部会提示「顶栏歌词已就绪 · 播放音乐即显示歌词」，播放任意音乐即可。
+
+- `app.ico` 已随仓库附带；重新生成：`pwsh tools/make_icon.ps1`
+- 调试构建：`dotnet build TopLyric.csproj -c Debug`
+- 更多说明见 [docs/DEVELOPMENT.md](docs/DEVELOPMENT.md)
 
 ## 使用说明
 
